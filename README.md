@@ -15,4 +15,4 @@ https://www.scrapethissite.com/pages/simple/
 - BeautifulSoup
 - Pandas
 
-## 📂 Project Structure
+ 
